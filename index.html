@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com">
+<title>ALLiber 내려받기</title>
+<style>
+  :root {
+    --bg: #fbf8f3; --fg: #1d1b18; --muted: #5f5a52; --card: #ffffff; --line: #e4ddd2;
+    --accent: #2f5d50; --on-accent: #ffffff; --soft: #e8f0ec; --warn: #fff4d6; --warn-line: #e9cf86;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151412; --fg: #ece7df; --muted: #b3ab9f; --card: #1f1d1a; --line: #37332d;
+      --accent: #8cc7b3; --on-accent: #0f1f1a; --soft: #22302b; --warn: #3a3220; --warn-line: #6b5a2c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: system-ui, -apple-system, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 19px; line-height: 1.6; word-break: keep-all;
+  }
+  main { max-width: 34rem; margin: 0 auto; padding: 1.5rem 1.1rem 3rem; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: .5rem 0 .3rem; }
+  .lead { color: var(--muted); margin: 0 0 1.4rem; }
+  .get {
+    display: block; text-align: center; text-decoration: none;
+    background: var(--accent); color: var(--on-accent);
+    font-size: 1.45rem; font-weight: 700; padding: 1.1rem 1rem; border-radius: 1rem;
+    min-height: 4rem;
+  }
+  .get:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  .meta { color: var(--muted); font-size: .85rem; margin: .7rem 0 0; overflow-wrap: anywhere; }
+  h2 { font-size: 1.35rem; margin: 2.2rem 0 .8rem; }
+  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  ol.steps > li {
+    background: var(--card); border: 1px solid var(--line); border-radius: 1rem;
+    padding: 1rem 1rem 1.1rem; margin: 0 0 1rem; counter-increment: s;
+  }
+  .num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 2.2rem; height: 2.2rem; border-radius: 50%;
+    background: var(--accent); color: var(--on-accent); font-weight: 700; margin-right: .5rem;
+  }
+  .step-title { font-size: 1.25rem; font-weight: 700; display: flex; align-items: center; margin-bottom: .5rem; }
+  .step p { margin: .4rem 0; }
+  b.ui { background: var(--soft); padding: 0 .35rem; border-radius: .35rem; white-space: nowrap; }
+  figure { margin: .8rem auto 0; max-width: 15rem; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: .8rem; color: var(--muted); text-align: center; margin-top: .3rem; }
+  .note {
+    background: var(--warn); border: 1px solid var(--warn-line); border-radius: .8rem;
+    padding: .8rem 1rem; margin: 1rem 0;
+  }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 2rem; }
+  footer a { color: inherit; }
+  /* SVG colours follow the theme */
+  .ph-body { fill: var(--card); stroke: var(--fg); }
+  .ph-screen { fill: var(--bg); stroke: var(--line); }
+  .ph-ink { fill: var(--fg); }
+  .ph-muted { fill: var(--muted); }
+  .ph-accent { fill: var(--accent); }
+  .ph-on { fill: var(--on-accent); }
+  .ph-sheet { fill: var(--card); stroke: var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <h1>ALLiber 내려받기</h1>
+  <p class="lead">책을 읽고 메모하는 안드로이드 앱이에요. 아래 단추 하나로 받고, 세 번만 누르면 설치돼요.</p>
+
+  <a class="get" id="get" href="https://github.com/hahahehedp-bot/ALLiber-releases/releases/latest/download/ALLiber.apk">ALLiber 내려받기</a>
+  <p class="meta" id="meta">v0.3.176 · 61.8 MB · sha256 d383cba53f8501b982af28229dea49c8df5c8d2d57306f53361dfb33befd13e7</p>
+
+  <div class="note">카카오톡에서 이 주소를 눌렀는데 받기가 안 되면, 오른쪽 위 <b class="ui">⋮</b>를 눌러 <b class="ui">다른 브라우저로 열기</b>(크롬)로 열어 주세요.</div>
+
+  <h2>설치는 이렇게</h2>
+  <ol class="steps">
+    <li class="step">
+      <div class="step-title"><span class="num">1</span>받은 파일 누르기</div>
+      <p>크롬이 «이 파일을 받을까요?» 하고 물으면 <b class="ui">다운로드</b>. 다 받아지면 아래에 뜨는 <b class="ui">열기</b>를 누르세요. 놓쳤다면 크롬 <b class="ui">⋮</b> → <b class="ui">다운로드</b>에서 <b>ALLiber.apk</b>를 누르면 돼요.</p>
+      <!-- 그림 자리: 나중에 시험 태블릿 실제 화면 사진으로 바꾼다 -->
+      <figure>
+        <svg viewBox="0 0 160 260" role="img" aria-label="휴대폰 아래쪽에 ALLiber.apk 다운로드 완료와 열기 단추가 보이는 그림">
+          <rect class="ph-body" x="4" y="4" width="152" height="252" rx="20" stroke-width="3"/>
+          <rect class="ph-screen" x="14" y="22" width="132" height="216" rx="8"/>
+          <rect class="ph-muted" x="26" y="40" width="80" height="8" rx="4" opacity=".35"/>
+          <rect class="ph-muted" x="26" y="56" width="108" height="8" rx="4" opacity=".25"/>
+          <rect class="ph-muted" x="26" y="72" width="96" height="8" rx="4" opacity=".25"/>
+          <rect class="ph-sheet" x="20" y="182" width="120" height="46" rx="8"/>
+          <text class="ph-ink" x="30" y="201" font-size="11" font-weight="700">ALLiber.apk</text>
+          <text class="ph-muted" x="30" y="217" font-size="9">다운로드 완료</text>
+          <rect class="ph-accent" x="98" y="196" width="36" height="22" rx="11"/>
+          <text class="ph-on" x="116" y="211" font-size="10" font-weight="700" text-anchor="middle">열기</text>
+        </svg>
+        <figcaption>그림은 예시예요. 폰마다 조금 달라요.</figcaption>
+      </figure>
+    </li>
+    <li class="step">
+      <div class="step-title"><span class="num">2</span>«이 출처 허용» 켜기</div>
+      <p>처음 한 번만 «보안을 위해 이 출처의 알 수 없는 앱을 설치할 수 없어요» 창이 떠요. <b class="ui">설정</b>을 누르고 <b class="ui">이 출처 허용</b>을 켠 다음, 뒤로 돌아오세요.</p>
+      <!-- 그림 자리: 나중에 시험 태블릿 실제 화면 사진으로 바꾼다 -->
+      <figure>
+        <svg viewBox="0 0 160 260" role="img" aria-label="설정 화면에서 이 출처 허용 스위치를 켜는 그림">
+          <rect class="ph-body" x="4" y="4" width="152" height="252" rx="20" stroke-width="3"/>
+          <rect class="ph-screen" x="14" y="22" width="132" height="216" rx="8"/>
+          <text class="ph-ink" x="26" y="50" font-size="12" font-weight="700">알 수 없는 앱 설치</text>
+          <text class="ph-muted" x="26" y="70" font-size="9">크롬</text>
+          <rect class="ph-sheet" x="20" y="90" width="120" height="40" rx="8"/>
+          <text class="ph-ink" x="30" y="114" font-size="11" font-weight="700">이 출처 허용</text>
+          <rect class="ph-accent" x="104" y="102" width="28" height="16" rx="8"/>
+          <circle class="ph-on" cx="124" cy="110" r="6"/>
+        </svg>
+        <figcaption>스위치를 켜면 돼요. 다음부턴 안 물어요.</figcaption>
+      </figure>
+    </li>
+    <li class="step">
+      <div class="step-title"><span class="num">3</span>«설치» 누르기</div>
+      <p><b class="ui">설치</b>를 누르세요. Play 프로텍트가 «알 수 없는 앱» 경고를 띄우면 <b class="ui">세부정보 더보기</b> → <b class="ui">무시하고 설치</b>를 누르면 돼요. 끝나면 <b class="ui">열기</b>!</p>
+      <!-- 그림 자리: 나중에 시험 태블릿 실제 화면 사진으로 바꾼다 -->
+      <figure>
+        <svg viewBox="0 0 160 260" role="img" aria-label="ALLiber를 설치할까요 창과 설치 단추가 보이는 그림">
+          <rect class="ph-body" x="4" y="4" width="152" height="252" rx="20" stroke-width="3"/>
+          <rect class="ph-screen" x="14" y="22" width="132" height="216" rx="8"/>
+          <rect class="ph-sheet" x="20" y="120" width="120" height="96" rx="10"/>
+          <rect class="ph-accent" x="30" y="132" width="22" height="22" rx="6"/>
+          <text class="ph-on" x="41" y="148" font-size="12" font-weight="700" text-anchor="middle">A</text>
+          <text class="ph-ink" x="58" y="148" font-size="11" font-weight="700">ALLiber</text>
+          <text class="ph-muted" x="30" y="172" font-size="9">이 앱을 설치할까요?</text>
+          <text class="ph-muted" x="44" y="203" font-size="10" text-anchor="middle">취소</text>
+          <rect class="ph-accent" x="86" y="190" width="46" height="20" rx="10"/>
+          <text class="ph-on" x="109" y="204" font-size="10" font-weight="700" text-anchor="middle">설치</text>
+        </svg>
+        <figcaption>경고 창이 떠도 놀라지 마세요. Play 스토어 밖에서 받은 앱이라 그래요.</figcaption>
+      </figure>
+    </li>
+  </ol>
+
+  <h2>이미 쓰고 있다면</h2>
+  <p>앱이 새 판을 스스로 알려 줘요. 따로 받을 필요 없어요.</p>
+
+  <footer>
+    <p>이 페이지는 아무것도 기록하지 않아요(분석·추적·외부 글꼴 없음). 받는 파일은 GitHub의 <a href="https://github.com/hahahehedp-bot/ALLiber-releases/releases/latest">최신 공개판</a>이에요. 지금은 임시 안내이고, 나중에 Play 스토어로 옮길 예정이에요.</p>
+  </footer>
+</main>
+<script>
+  // 최신 공개판의 판 번호·크기·sha256으로 한 줄을 고친다. 실패하면 위 글자를 그대로 둔다.
+  fetch('https://api.github.com/repos/hahahehedp-bot/ALLiber-releases/releases/latest', {
+    headers: { 'Accept': 'application/vnd.github+json' }, credentials: 'omit', referrerPolicy: 'no-referrer'
+  }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rel) {
+    if (!rel || !rel.assets) return;
+    var a = rel.assets.filter(function (x) { return x.name === 'ALLiber.apk'; })[0];
+    if (!a) return;
+    var sha = (a.digest || '').replace(/^sha256:/, '');
+    var mb = (a.size / 1048576).toFixed(1);
+    document.getElementById('meta').textContent = rel.tag_name + ' · ' + mb + ' MB' + (sha ? ' · sha256 ' + sha : '');
+  }).catch(function () {});
+</script>
+</body>
+</html>
