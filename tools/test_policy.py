@@ -11,9 +11,9 @@ class PolicyTest(unittest.TestCase):
         return [row["module"] for row in policy["withdrawn"]]
 
     def test_off_adds_and_on_removes(self):
-        off = change(self.policy("a"), "module-off a b-2 b-2", "2026-02-02")
+        off = change(self.policy("a"), "module-off a b-2 b-2", "2026-02-02T01:02:03Z")
         self.assertEqual((["a", "b-2"], 5), (self.names(off), off["serial"]))
-        self.assertEqual(["2026-01-01", "2026-02-02"], [row["since"] for row in off["withdrawn"]])
+        self.assertEqual(["2026-01-01", "2026-02-02T01:02:03Z"], [row["since"] for row in off["withdrawn"]])
         on = change(off, "module-on a not-there", "2026-02-03")
         self.assertEqual((["b-2"], 6), (self.names(on), on["serial"]))
 
