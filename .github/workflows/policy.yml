@@ -25,7 +25,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       ISSUE: ${{ github.event.issue.number }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
       - name: Change the list
@@ -40,7 +40,7 @@ jobs:
           git push origin main
       - name: Say what happened
         run: |
-          gh issue comment "$ISSUE" --body "보냈습니다. 지금 모두에게 꺼 둔 모듈: $(cat now.txt)"
+          gh issue comment "$ISSUE" --body "목록을 고쳤습니다. 지금 끄기 목록에 있는 이름: $(cat now.txt)"
           gh issue close "$ISSUE"
       - name: Say that it failed
         if: failure()
