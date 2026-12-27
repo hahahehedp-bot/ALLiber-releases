@@ -29,3 +29,9 @@
 ---
 
 <sub>이 저장소에는 소스도, 이력도, 설계 문서도 없습니다. 배포본만 있습니다.</sub>
+
+## `policy.json`
+
+The list of modules turned off in every ALLiber app. The apps read it by themselves, without an update. It changes when the
+owner of this repository opens an issue titled `module-off <id> …` or `module-on <id> …`; the ALLiber admin page fills that in.
+Issues from anyone else change nothing. When editing the file by hand, raise `serial`: the apps ignore a lower number than they have.
