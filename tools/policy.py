@@ -26,7 +26,7 @@ def check(policy):
     return policy
 
 
-def change(policy, title, today):
+def change(policy, title, now):
     """The new policy, or None when the title is not ours. A name already there (or gone) changes nothing but the serial."""
     asked = TITLE.fullmatch(title)
     if asked is None:
@@ -35,13 +35,13 @@ def change(policy, title, today):
     rows = [row for row in check(policy)["withdrawn"] if asked[1] == "off" or row["module"] not in names]
     if asked[1] == "off":
         there = {row["module"] for row in rows}
-        rows += [{"module": name, "since": today} for name in names if name not in there]
+        rows += [{"module": name, "since": now} for name in names if name not in there]
     return check({"format": 1, "serial": policy["serial"] + 1, "withdrawn": rows})
 
 
 def main():
     path = pathlib.Path(sys.argv[1])
-    new = change(json.loads(path.read_text("utf-8")), os.environ["TITLE"], datetime.date.today().isoformat())
+    new = change(json.loads(path.read_text("utf-8")), os.environ["TITLE"], datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     if new is None:
         sys.exit("The title is not a module request.")
     text = json.dumps(new, indent=2, ensure_ascii=False) + "\n"
